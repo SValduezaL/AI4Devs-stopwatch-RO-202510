@@ -1,0 +1,99 @@
+/* styles.css */
+:root {
+    --bg-color: #fff5ec;
+    --accent-color: #d87b4a;
+    --accent-hover: #e89a6d;
+    --text-color: #333;
+    --button-bg: #f2c48d;
+    --button-hover: #e6b77b;
+    --border-radius: 10px;
+    --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+    padding: 1rem;
+    width: 90%;
+    max-width: 600px;
+}
+
+.timer-section {
+    background: #fff;
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    width: 100%;
+    text-align: center;
+}
+
+.display {
+    font-size: 3rem;
+    margin: 1rem 0;
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+button {
+    background-color: var(--button-bg);
+    border: none;
+    border-radius: var(--border-radius);
+    padding: 0.8rem 1.2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--button-hover);
+}
+
+.inputs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+input {
+    width: 60px;
+    padding: 0.4rem;
+    border-radius: var(--border-radius);
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .display {
+        font-size: 2.2rem;
+    }
+    button {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+}
